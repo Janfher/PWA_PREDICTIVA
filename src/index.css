@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Contenedor principal neumórfico */
+.neumorphic-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 40px;
+  max-width: 400px;
+  margin: auto;
+  background: #c2c4cc; /* Fondo más oscuro */
+  border-radius: 25px;
+  box-shadow: 30px 30px 70px rgba(0, 0, 0, 0.2), -30px -30px 70px rgba(138, 126, 126, 0.4);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+} 
+
+.neumorphic-card:hover {
+  box-shadow: 40px 40px 80px rgba(3, 3, 3, 0.3), -40px -40px 80px rgba(255, 255, 255, 0.4);
+  transform: translateY(-8px);
+}
+
+/* Estilo para los campos de entrada neumórficos */
+.neumorphic-input {
+  background: #e0e5ec;
+  border-radius: 20px;
+  padding: 15px 20px;
+  width: 100%;
+  font-size: 1rem;
+  margin-top: 15px; /* Reducido el margen superior para alinearlos mejor */
+  border: none;
+  box-shadow: inset 8px 8px 15px rgba(224, 229, 236, 0.4), inset -8px -8px 15px rgba(82, 56, 56, 0.6);
+  transition: box-shadow 0.3s ease, background 0.3s ease, transform 0.3s ease;
+}
+
+.neumorphic-input:focus {
+  outline: none;
+  box-shadow: inset 0 0 0 5px #d2d2e9, 0 0 10px rgba(0, 0, 0, 0.2);
+  background: #f0f5fc;
+  transform: scale(1.05);
+}
+
+/* Estilo del botón de iniciar sesión neumórfico */
+.neumorphic-button {
+  background: #4e545c;
+  border-radius: 20px;
+  padding: 15px 0;
+  width: 100%;
+  box-shadow: 30px 30px 60px rgba(0, 0, 0, 0.3), -30px -30px 60px rgba(255, 255, 255, 0.4);
+  border: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  transition: all 0.3s ease;
+  margin-top: 20px; /* Añadí un pequeño margen para que no esté tan pegado */
+}
+
+.neumorphic-button:hover {
+  background: #34495e;
+  box-shadow: 40px 40px 80px rgba(0, 0, 0, 0.5), -40px -40px 80px rgba(255, 255, 255, 0.4);
+  transform: translateY(-5px);
+}
+
+.neumorphic-button:active {
+  background: #2f3b44;
+  box-shadow: inset 10px 10px 20px rgba(163, 177, 198, 0.5), inset -10px -10px 20px rgba(255, 255, 255, 0.5);
+}
+
+.neumorphic-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 5px #4a90e2;
+}
+
+/* Estilo para el botón de crear cuenta */
+.neumorphic-button-register {
+  background: #f0f5fc;
+  border-radius: 20px;
+  padding: 12px 20px;
+  width: 100%;
+  box-shadow: 10px 10px 20px rgba(163, 177, 198, 0.3), -10px -10px 20px rgba(255, 255, 255, 0.3);
+  font-size: 1rem;
+  color: #506679;
+  text-decoration: none; /* Eliminar subrayado */
+  transition: all 0.3s ease;
+  margin-top: 5px; /* Añadido margen para separarlo del botón "Iniciar sesión" */
+}
+
+.neumorphic-button-register:hover {
+  background: #e5efff;
+  box-shadow: 15px 15px 30px rgba(0, 0, 0, 0.4), -15px -15px 30px rgba(255, 255, 255, 0.4);
+}
+
+.neumorphic-button-register:focus {
+  outline: none;
+  box-shadow: 0 0 0 5px #4a90e2;
+}
+
+/* Estilo del ícono de ojo */
+.password-eye-button {
+  position: absolute;
+  top: 90%; /* Centrado verticalmente */
+  right: 10px;
+  transform: translateY(-90%); /* Alineación perfecta */
+  cursor: pointer;
+}
